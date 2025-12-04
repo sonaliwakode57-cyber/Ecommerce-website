@@ -1,0 +1,300 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.mainDiv{
+    display:flex;
+    margin-top: 50px;
+    justify-content: space-around;
+}
+.firstDiv{
+    padding-left: 0px;
+    font-weight: bold;
+    padding-right: 200px;
+    font-size: 20px;
+  }
+.pftag{
+    word-spacing: 20px;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+.fbutton{
+    background-color: black;
+    color:aliceblue;
+    border-radius: 10px ;
+    padding: 5px;
+    border: 2px solid;
+}
+.h2{
+    padding-left: 50px;
+    font-weight: bold;
+}
+.secondDiv{
+    background-color: rgb(219, 216, 216);
+    margin-top: 50px;
+    height: 490px;
+    width: 1225px;
+    margin-left: 70px;
+    border: 1px solid rgb(219, 216, 216);
+    border-radius: 10px;
+    display: flex;
+    padding-top: 40px;
+}
+.childDiv{
+         padding-left: 150px;
+         margin-top: 50px;
+}
+.secondDiv img{
+    /* margin: 10%; */
+
+}
+.first{
+    background-color: white;
+    height: 60px;
+    width: 270px;
+    font-weight: bold;
+    font-size: 60px;
+    padding-left: 5px;
+}
+.second{
+    font-weight: bold;
+    font-size: 60px;
+}
+.third{
+    background-color: rgb(243, 200, 119);
+    height: 60px;
+    width: 280px ;
+    font-size: 60px;
+    font-weight: bold ;
+    padding-left: 5px;
+}
+.four{
+    font-size: 60px;
+    font-weight: bold;
+}
+.pstag{
+    font-weight: bold;
+}
+.sbutton{
+    background-color: black;
+    color:aliceblue;
+    border-radius: 10px ;
+    padding: 10px;
+    border: 2px solid;
+}
+.img{
+    margin-top: 200px;
+    height: 450px;
+    width: 350px;
+    padding-right: 200px;
+}
+img{
+    padding-left: 80px;
+}
+.brands{
+    height: 80px;
+    width: 1350px;
+    background-color: rgb(243, 200, 119);
+    line-height: 10px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.brands img{
+    height: 50px;
+    object-fit: contain;
+    padding-left: 0px;
+}
+
+.thirdchild{
+   margin-left: 70px;
+    margin-top: 30px;
+}
+
+.card img{
+     height: 400px;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.cards h3{
+    padding-left: 80px;
+    font-weight: bold;
+    padding-top: 10px;
+}
+.card p{
+    opacity: 0.5;
+    padding-left: 80px;
+    padding-top: 5px;
+}
+.fourthDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 98.8vw;
+    background-color: #ffcc33;
+    height: 80vh;
+}
+.rightcontent{
+     padding-left: 100px;
+     padding-top: 50px;
+     padding-bottom: 50px;
+     padding-right: 200px;
+}
+.htag{
+    font-size: 60px;
+    background-color:antiquewhite;
+    height: 80px;
+    width: 240px;
+    font-weight: bold;
+}
+.htag2{
+    font-size: 55px;
+    font-weight: bold;
+}
+.rightcontent p{
+    font-size: 20px;
+}
+.rightcontent button{
+      background-color: black;
+      color: antiquewhite;
+      padding: 10px;
+      border-radius: 10px;
+}
+.leftcontent{
+    position: relative;
+}
+.leftcontent img{
+    width: 700px;
+    height: 610px;
+    padding-left: 100px;
+    padding-bottom: 45px;
+} 
+.childfDivf{
+   margin-left: 70px;
+    margin-top: 30px;
+}  
+.picture{
+    display: flex;
+    justify-content: space-between;
+    /* gap: 1px;    */
+} 
+
+.pictures img{
+    width: 650px;
+    padding-right: 70px;
+    height: 300px;
+
+}
+.pictures h3{
+    padding-left: 85px;
+    font-weight: bold;
+    padding-top: 10px;
+}
+.pictures p{
+    opacity: 0.5;
+    padding-left: 85px;
+    padding-top: 5px;    
+}
+.phone{
+    display: flex;
+    justify-content: space-around;
+}
+.text{
+    margin-top: 200px;
+    padding-left: 200px;
+}
+.text h2{
+    font-weight: bold;
+    font-size: 40px;
+    line-height: 50px;
+}
+.text p{ 
+    opacity: 0.5;
+    font-size: 15px;
+    padding-top: 20px;
+}
+.photo{
+    height: 600px;
+    width: 500px;
+} 
+.photo img{
+    padding-top: 50px;
+    padding-right: 100px;
+    margin-left: -200px;
+}    
+.orangeDiv{
+    background-color: orange;
+    padding: 100px;
+    height: 300px;
+    text-align: center;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.orangeDiv h2{
+    font-size: 30px;
+    line-height: 40px;
+    color: aliceblue;
+    font: bold;
+}
+.orangeDiv p{
+    color: aliceblue;
+}
+.orangeDiv input{
+    padding: 10px;
+    width: 250px ;
+    border: none;
+    border-radius: 10px ;
+}
+.orangeDiv button{
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+.blackDiv{
+    background-color: black;
+    color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    height: 300px;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding :   90px; 
+    margin-bottom: 20px;
+}
+.Fcontainer p{
+    color: gray;
+}
+.blackDiv LI{
+    list-style-type: none;
+    padding-top: 10px;
+}
+.list{
+    color: gray;
+}
+.fimg{
+     height: 50px;
+     margin-left: -80px;
+}
+.fimgs{
+    height: 50px;
+    padding-left: 10px;
+}
+.online{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.online img{
+      width: 100px;
+      
+}
